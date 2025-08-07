@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Shop Operations Dashboard</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="styles.css">
+    <!-- Chart.js CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <header>
+        <h1>Shop Operations Dashboard</h1>
+    </header>
+    <main>
+        <section class="summary">
+            <div class="card">
+                <h2>Total Sales</h2>
+                <p id="totalSales">0</p>
+            </div>
+            <div class="card">
+                <h2>Total Items</h2>
+                <p id="totalItems">0</p>
+            </div>
+            <div class="card">
+                <h2>Agents</h2>
+                <p id="agentCount">2</p>
+            </div>
+        </section>
+        <section class="charts">
+            <h2>Agent KPI Overview</h2>
+            <canvas id="kpiChart"></canvas>
+        </section>
+        <section class="kpi">
+            <h2>
+                Agent Monthly KPIs
+                <select id="agentFilter">
+                    <option value="">All Agents</option>
+                </select>
+            </h2>
+            <table id="kpiTable">
+                <thead>
+                    <tr>
+                        <th>Agent Name</th>
+                        <th>Month</th>
+                        <th>Item</th>
+                        <th>KPI Target</th>
+                        <th>Actual</th>
+                        <th>Weightage</th>
+                        <th>Edit</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <!-- Populated by JS -->
+                </tbody>
+            </table>
+        </section>
+    </main>
+    <footer>
+        &copy; 2025 Shop Dashboard
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
